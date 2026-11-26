@@ -3,96 +3,100 @@
 @tailwind utilities;
 
 /* ================================================================
-   ARCHITECTURAL MONOCHROME & KINETIC OPAL — 2026 DESIGN SYSTEM
+   KBA — 2026 DESIGN SYSTEM
+   Warm ink · bone paper · one signal accent
    ================================================================ */
 :root {
-  /* Depths - Deep Graphite Obsidian */
-  --void: #08090d;
-  --surface: rgba(16, 18, 25, 0.6);
-  --surface-solid: #0d0f15;
-  --surface-elevated: rgba(24, 27, 38, 0.75);
-  --surface-card: #11131c;
-  --surface-glass: rgba(16, 18, 25, 0.65);
+  /* Core palette */
+  --k-ink: #0b0b0a;
+  --k-ink-2: #121210;
+  --k-ink-3: #1a1a17;
+  --k-paper: #edeae3;
+  --k-paper-2: #b9b5ab;
+  --k-paper-3: #7a776f;
+  --k-paper-4: #4a4843;
+  --k-line: rgba(237, 234, 227, 0.1);
+  --k-line-2: rgba(237, 234, 227, 0.18);
+  --k-accent: #ff5b24;
+  --k-accent-soft: rgba(255, 91, 36, 0.14);
+  --k-ok: #8be28b;
 
-  /* Typography Colors - Platinum Alabaster & Muted Slate */
-  --ivory: #f1f3f7;
-  --ivory-muted: #9499ad;
-  --ivory-dim: #595e72;
-  --ivory-ghost: rgba(241, 243, 247, 0.08);
+  /* Type */
+  --k-sans: var(--font-geist), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --k-mono: var(--font-geist-mono), ui-monospace, 'SF Mono', Menlo, monospace;
+  --k-serif: var(--font-instrument), 'Times New Roman', Georgia, serif;
 
-  /* Kinetic Opal Accents (Subtle, Muted, Refined — never aggressive) */
-  --opal-cyan: #7dd3fc;
-  --opal-violet: #a78bfa;
-  --opal-teal: #5eead4;
-  --opal-emerald: #6ee7b7;
+  /* Layout */
+  --k-gutter: clamp(18px, 3.2vw, 48px);
+  --k-max: 1680px;
+  --k-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --k-ease-io: cubic-bezier(0.76, 0, 0.24, 1);
+
+  /* ---- Legacy tokens (case studies & resources pages) ---- */
+  --void: var(--k-ink);
+  --surface: rgba(20, 20, 18, 0.6);
+  --surface-solid: #121210;
+  --surface-elevated: rgba(28, 28, 25, 0.75);
+  --surface-card: #141412;
+  --surface-glass: rgba(20, 20, 18, 0.65);
+  --ivory: var(--k-paper);
+  --ivory-muted: var(--k-paper-2);
+  --ivory-dim: var(--k-paper-3);
+  --ivory-ghost: rgba(237, 234, 227, 0.08);
+  --opal-cyan: #ff8a5c;
+  --opal-violet: #ff5b24;
+  --opal-teal: #f2c28b;
+  --opal-emerald: #8be28b;
   --opal-rose: #fda4af;
   --opal-amber: #fcd34d;
-
-  /* Aliased accents to match component variables seamlessly */
-  --aurora-blue: #7dd3fc;
-  --aurora-violet: #a78bfa;
-  --aurora-teal: #5eead4;
-  --aurora-rose: #fda4af;
-  --aurora-amber: #fcd34d;
-
-  /* Refined, whisper-delicate gradients */
-  --gradient-primary: linear-gradient(135deg, #a78bfa 0%, #7dd3fc 100%);
-  --gradient-aurora: linear-gradient(135deg, #7dd3fc 0%, #5eead4 50%, #a78bfa 100%);
-  --gradient-subtle: linear-gradient(135deg, rgba(167, 139, 250, 0.08), rgba(125, 211, 252, 0.08));
+  --aurora-blue: var(--opal-cyan);
+  --aurora-violet: var(--opal-violet);
+  --aurora-teal: var(--opal-teal);
+  --aurora-rose: var(--opal-rose);
+  --aurora-amber: var(--opal-amber);
+  --gradient-primary: linear-gradient(135deg, #ff5b24 0%, #ff9a6b 100%);
+  --gradient-aurora: linear-gradient(135deg, #ff9a6b 0%, #f2c28b 50%, #ff5b24 100%);
+  --gradient-subtle: linear-gradient(135deg, rgba(255, 91, 36, 0.08), rgba(242, 194, 139, 0.06));
   --gradient-card: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 100%);
-
-  /* Hairline Borders */
-  --border-subtle: rgba(255, 255, 255, 0.06);
-  --border-default: rgba(255, 255, 255, 0.1);
-  --border-hover: rgba(255, 255, 255, 0.18);
-  --border-accent: rgba(167, 139, 250, 0.35);
-
-  /* Shadows — Soft, Deep, Atmospheric */
+  --border-subtle: rgba(237, 234, 227, 0.07);
+  --border-default: rgba(237, 234, 227, 0.12);
+  --border-hover: rgba(237, 234, 227, 0.22);
+  --border-accent: rgba(255, 91, 36, 0.4);
   --shadow-card: 0 12px 36px -12px rgba(0, 0, 0, 0.7);
-  --shadow-card-hover: 0 20px 48px -12px rgba(0, 0, 0, 0.85), 0 0 24px rgba(167, 139, 250, 0.1);
-  --shadow-glow-blue: 0 0 30px rgba(125, 211, 252, 0.12);
-  --shadow-glow-violet: 0 0 30px rgba(167, 139, 250, 0.12);
-
-  /* Typography Stacks */
-  --font-display: var(--font-display, 'Space Grotesk'), -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-body: var(--font-body, 'Inter'), -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-mono: var(--font-mono, 'JetBrains Mono'), ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
-  --font-serif: var(--font-serif, 'Playfair Display'), Georgia, serif;
-
-  /* Spacing */
+  --shadow-card-hover: 0 20px 48px -12px rgba(0, 0, 0, 0.85);
+  --shadow-glow-blue: 0 0 30px rgba(255, 91, 36, 0.1);
+  --shadow-glow-violet: 0 0 30px rgba(255, 91, 36, 0.12);
+  --font-display: var(--k-sans);
+  --font-body: var(--k-sans);
+  --font-mono: var(--k-mono);
+  --font-serif: var(--k-serif);
   --section-pad-y: clamp(80px, 10vh, 130px);
-  --section-pad-x: clamp(20px, 4vw, 44px);
+  --section-pad-x: var(--k-gutter);
   --max-w: 1240px;
-
-  /* Radii */
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 16px;
   --radius-xl: 22px;
-
-  /* Physics Transitions */
-  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-expo: var(--k-ease);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
   --duration-fast: 0.18s;
   --duration-normal: 0.32s;
   --duration-slow: 0.55s;
-
-  /* Legacy mappings */
-  --ink: var(--void);
+  --ink: var(--k-ink);
   --panel: var(--surface);
   --panel-elevated: var(--surface-elevated);
-  --paper: var(--ivory);
+  --paper: var(--k-paper);
   --brass: var(--opal-amber);
   --teal: var(--opal-teal);
-  --muted: var(--ivory-muted);
-  --muted-2: var(--ivory-dim);
-  --khb-font-mono: var(--font-mono);
-  --khb-font-sans: var(--font-body);
-  --khb-font-serif: var(--font-serif);
+  --muted: var(--k-paper-2);
+  --muted-2: var(--k-paper-3);
+  --khb-font-mono: var(--k-mono);
+  --khb-font-sans: var(--k-sans);
+  --khb-font-serif: var(--k-serif);
 }
 
 /* ================================================================
-   RESET & BASE STYLES
+   RESET & BASE
    ================================================================ */
 *,
 *::before,
@@ -103,224 +107,93 @@
 }
 
 html {
-  scroll-behavior: smooth;
-  background-color: var(--void);
-  color: var(--ivory);
+  background-color: var(--k-ink);
+  color: var(--k-paper);
   text-rendering: optimizeLegibility;
   -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
 }
 
 body {
   min-height: 100vh;
-  background-color: var(--void);
-  color: var(--ivory);
-  font-family: var(--font-body);
-  font-size: 15.5px;
-  line-height: 1.68;
+  background-color: var(--k-ink);
+  color: var(--k-paper);
+  font-family: var(--k-sans);
+  font-size: 16px;
+  line-height: 1.6;
   overflow-x: hidden;
-  position: relative;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 ::selection {
-  background-color: rgba(167, 139, 250, 0.25);
-  color: #ffffff;
+  background-color: var(--k-accent);
+  color: var(--k-ink);
 }
 
-/* ================================================================
-   MINIMALIST SLEEK SCROLLBAR
-   ================================================================ */
+:focus-visible {
+  outline: 1.5px solid var(--k-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
 ::-webkit-scrollbar {
-  width: 5px;
+  width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: var(--void);
+  background: var(--k-ink);
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.12);
-  border-radius: 4px;
+  background: rgba(237, 234, 227, 0.16);
+  border-radius: 6px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(167, 139, 250, 0.35);
+  background: var(--k-accent);
 }
 
-/* ================================================================
-   PAGE ATMOSPHERIC WRAPPER
-   ================================================================ */
+/* Legacy wrappers still referenced by older pages */
 .page-content-wrap {
   position: relative;
   width: 100%;
   min-height: 100vh;
-  overflow: hidden;
-  background: var(--void);
+  background: var(--k-ink);
 }
-
-/* Delicate mathematical point grid */
-.bg-pixel-blocks {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  opacity: 0.35;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
-  background-size: 32px 32px;
-}
-
-/* Ultra-subtle film grain */
-.pixel-grid-overlay {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 1;
-  opacity: 0.12;
-  background: repeating-linear-gradient(
-    0deg,
-    rgba(255, 255, 255, 0.04) 0px,
-    rgba(255, 255, 255, 0.04) 1px,
-    transparent 1px,
-    transparent 3px
-  );
-}
-
-/* Soft atmospheric vignette */
-.bg-vignette {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 1;
-  background: radial-gradient(
-    ellipse at 50% 20%,
-    transparent 0%,
-    rgba(8, 9, 13, 0.4) 60%,
-    var(--void) 100%
-  );
-}
-
 .page-main-content {
   position: relative;
   z-index: 2;
   width: 100%;
 }
-
 .page-fixed-ui {
   position: relative;
   z-index: 50;
 }
 
 /* ================================================================
-   FLUID MAGNETIC CURSOR
+   CURSOR (legacy class names kept for the global cursor component)
    ================================================================ */
-@media (hover: hover) and (pointer: fine) {
-  .retro-cursor-glow {
-    position: fixed;
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    pointer-events: none;
-    z-index: 9999;
-    transform: translate(-50%, -50%);
-    background: radial-gradient(
-      circle,
-      rgba(167, 139, 250, 0.22) 0%,
-      rgba(125, 211, 252, 0.08) 45%,
-      transparent 75%
-    );
-    mix-blend-mode: screen;
-    transition: width 0.25s var(--ease-out-expo),
-      height 0.25s var(--ease-out-expo),
-      opacity 0.2s ease;
-    opacity: 0.75;
-  }
-
-  .retro-cursor-glow.is-active {
-    width: 48px;
-    height: 48px;
-    background: radial-gradient(
-      circle,
-      rgba(167, 139, 250, 0.35) 0%,
-      rgba(125, 211, 252, 0.15) 50%,
-      transparent 80%
-    );
-    opacity: 1;
-  }
-
-  .retro-cursor-core {
-    position: fixed;
-    width: 5px;
-    height: 5px;
-    border-radius: 50%;
-    pointer-events: none;
-    z-index: 10000;
-    transform: translate(-50%, -50%);
-    background: #ffffff;
-    box-shadow: 0 0 8px rgba(255, 255, 255, 0.8), 0 0 16px rgba(167, 139, 250, 0.5);
-    transition: transform 0.18s var(--ease-out-expo), background-color 0.2s ease;
-  }
-
-  .retro-cursor-core.is-active {
-    transform: translate(-50%, -50%) scale(1.4);
-    background: var(--opal-cyan);
-    box-shadow: 0 0 10px var(--opal-cyan), 0 0 20px rgba(125, 211, 252, 0.6);
-  }
-}
-
 @media (hover: none) {
-  .retro-cursor-glow,
-  .retro-cursor-core {
+  .k-cursor {
     display: none !important;
   }
-}
-
-/* ================================================================
-   SCROLL PROGRESS HUD (MINIMALIST)
-   ================================================================ */
-.scroll-progress-hud {
-  position: fixed;
-  right: 20px;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 40;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  pointer-events: none;
-}
-
-@media (max-width: 1024px) {
-  .scroll-progress-hud {
-    display: none;
-  }
-}
-
-.scroll-hud-track {
-  width: 1.5px;
-  height: 120px;
-  background: rgba(255, 255, 255, 0.08);
-  border-radius: 1px;
-  overflow: hidden;
-  position: relative;
-}
-
-.scroll-hud-fill {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  background: var(--gradient-primary);
-  border-radius: 1px;
-  transition: height 0.12s linear;
-}
-
-.scroll-hud-val {
-  font-family: var(--font-mono);
-  font-size: 9.5px;
-  letter-spacing: 0.15em;
-  color: var(--ivory-dim);
-  writing-mode: vertical-rl;
-  text-orientation: mixed;
-  margin-top: 6px;
 }
 
 /* ================================================================

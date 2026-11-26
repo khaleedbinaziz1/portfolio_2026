@@ -1,8 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import "./site.css";
 import StructuredData from "@/components/StructuredData";
 import RetroCursor from "@/components/RetroCursor";
-import { spaceGrotesk, inter, jetbrainsMono, playfair } from "@/public/fonts";
+import CommandPalette from "@/components/CommandPalette";
+import { geist, geistMono, instrumentSerif } from "@/public/fonts";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://khaledbinaziz.dev";
 
@@ -81,6 +83,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
+  themeColor: "#0b0b0a",
+  colorScheme: "dark",
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
@@ -95,12 +99,13 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`scroll-smooth ${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} ${playfair.variable}`}
+      className={`${geist.variable} ${geistMono.variable} ${instrumentSerif.variable}`}
     >
-      <body className="bg-[#050508] text-[#f0ece2] font-sans antialiased">
+      <body>
         <StructuredData />
         <RetroCursor />
         {children}
+        <CommandPalette />
       </body>
     </html>
   );

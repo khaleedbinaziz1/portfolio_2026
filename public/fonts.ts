@@ -1,39 +1,35 @@
-import { Space_Grotesk, Inter, JetBrains_Mono, Playfair_Display } from 'next/font/google';
+import { Geist, Geist_Mono, Instrument_Serif } from 'next/font/google';
 
-// Display / headings — bold, geometric, modern
-export const spaceGrotesk = Space_Grotesk({
+// Display + body — precise neo-grotesk
+export const geist = Geist({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-display',
+  weight: ['300', '400', '500', '600', '700'],
+  variable: '--font-geist',
   display: 'swap',
 });
 
-// Body text — clean, legible, refined
-export const inter = Inter({
+// Micro labels, metadata, ASCII rendering
+export const geistMono = Geist_Mono({
   subsets: ['latin'],
   weight: ['400', '500', '600'],
-  variable: '--font-body',
+  variable: '--font-geist-mono',
   display: 'swap',
 });
 
-// Code / labels — monospace accents
-export const jetbrainsMono = JetBrains_Mono({
+// Editorial italic accents
+export const instrumentSerif = Instrument_Serif({
   subsets: ['latin'],
-  weight: ['400', '500', '600'],
-  variable: '--font-mono',
-  display: 'swap',
-});
-
-// Serif accents — editorial emphasis
-export const playfair = Playfair_Display({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
+  weight: ['400'],
   style: ['normal', 'italic'],
-  variable: '--font-serif',
+  variable: '--font-instrument',
   display: 'swap',
 });
 
-// Legacy aliases for components that haven't been updated yet
-export const plexMono = jetbrainsMono;
-export const plexSerif = playfair;
-export const plexSans = inter;
+// Legacy aliases (resources pages read `.variable` from these)
+export const jetbrainsMono = geistMono;
+export const spaceGrotesk = geist;
+export const inter = geist;
+export const playfair = instrumentSerif;
+export const plexMono = geistMono;
+export const plexSerif = instrumentSerif;
+export const plexSans = geist;
