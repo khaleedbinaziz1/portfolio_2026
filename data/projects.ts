@@ -53,12 +53,10 @@ export const projects: Project[] = [
     title: 'Kumira — Boat Ticketing Platform',
     name: 'Kumira',
     category: 'Booking · Payments',
-    domain: 'kumiraguptachara.com',
     description: 'Full-stack boat ticket booking platform with payment processing and operations management.',
     longDescription:
       'Boat ticketing platform with real-time seat availability, role-based dashboards for counter staff and admins, and Aamar Pay payment integration.',
     tech: ['Next.js', 'Node.js', 'Express', 'MongoDB', 'Aamar Pay API'],
-    live: 'https://kumiraguptachara.com/',
     github: '#',
     featured: true,
     image: '/images/kumira.png',

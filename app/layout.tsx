@@ -1,39 +1,21 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import "./site.css";
+import "./home.css";
+import { personalInfo } from "@/data/personal";
 import StructuredData from "@/components/StructuredData";
-import RetroCursor from "@/components/RetroCursor";
-import CommandPalette from "@/components/CommandPalette";
 import { geist, geistMono, instrumentSerif } from "@/public/fonts";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://khaledbinaziz.dev";
+const { siteUrl } = personalInfo;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Khaled Bin Aziz | Full-Stack Developer & Software Engineer",
+    default: "Khaled Bin Aziz | Mac Apps for Everyday Annoyances",
     template: "%s | Khaled Bin Aziz",
   },
-  description:
-    "Full-Stack Developer specializing in React, Next.js, and Node.js. Building scalable web applications serving 5,000+ users. Expert in TypeScript, system design, and cloud deployment. Currently pursuing MSc in Computer Science.",
-  keywords: [
-    "Full-Stack Developer",
-    "Software Engineer",
-    "React",
-    "Next.js",
-    "Node.js",
-    "TypeScript",
-    "Web Developer",
-    "Portfolio",
-    "Bangladesh",
-    "Chittagong",
-    "Frontend Developer",
-    "Backend Developer",
-    "MongoDB",
-    "Express.js",
-    "E-commerce Developer",
-    "Web Applications",
-  ],
+  description: "Free Mac apps: Haul moves large apps to an external drive, Knock makes sure you don’t miss meetings, Shelf keeps what you copy.",
+  keywords: ['Mac apps', 'clipboard manager for Mac', 'MacBook notch app', 'meeting reminder for Mac', 'move apps to external drive', 'web app developer', 'AI developer', 'hire a developer', 'SaaS MVP development', 'AI chatbot development', 'AI agent development', 'ChatGPT integration', 'Claude integration', 'full-stack developer', 'Next.js developer', 'React developer', 'Node.js developer', 'e-commerce development', 'booking system development', 'payment integration', 'Stripe integration', 'fix bugs', 'fix vibe coded app', 'freelance developer', 'remote developer', 'idea to launch', 'Khaled Bin Aziz'],
   authors: [{ name: "Khaled Bin Aziz", url: "https://github.com/khaleedbinaziz1" }],
   creator: "Khaled Bin Aziz",
   publisher: "Khaled Bin Aziz",
@@ -56,28 +38,17 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: siteUrl,
     siteName: "Khaled Bin Aziz Portfolio",
-    title: "Khaled Bin Aziz | Full-Stack Developer & Software Engineer",
-    description:
-      "Full-Stack Developer specializing in React, Next.js, and Node.js. Building scalable web applications serving 5,000+ users. Expert in TypeScript, system design, and cloud deployment.",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Khaled Bin Aziz - Full-Stack Developer",
-      },
-    ],
+    title: "Khaled Bin Aziz | Mac Apps for Everyday Annoyances",
+    description: "Free Mac apps: Haul moves large apps to an external drive, Knock makes sure you don’t miss meetings, Shelf keeps what you copy.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Khaled Bin Aziz | Full-Stack Developer",
-    description:
-      "Full-Stack Developer specializing in React, Next.js, and Node.js. Building scalable web applications.",
-    images: ["/og-image.png"],
+    title: "Khaled Bin Aziz | Mac Apps for Everyday Annoyances",
+    description: "Free Mac apps: Haul moves large apps to an external drive, Knock makes sure you don’t miss meetings, Shelf keeps what you copy.",
     creator: "@khaledbinaziz",
   },
   alternates: {
-    canonical: siteUrl,
+    canonical: "./",
   },
   category: "technology",
 };
@@ -103,9 +74,7 @@ export default function RootLayout({
     >
       <body>
         <StructuredData />
-        <RetroCursor />
         {children}
-        <CommandPalette />
       </body>
     </html>
   );

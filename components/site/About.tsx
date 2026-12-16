@@ -52,7 +52,7 @@ export default function About() {
 
   return (
     <section id="about" className="k-section k-about">
-      <SectionRule n="02" label="About" />
+      <SectionRule n="01" label="About" />
 
       <ScrollText
         className="k-about__statement"

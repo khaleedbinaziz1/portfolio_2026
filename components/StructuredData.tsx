@@ -1,11 +1,13 @@
+import { personalInfo } from '@/data/personal';
+
 export default function StructuredData() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: 'Khaled Bin Aziz',
-    jobTitle: 'Full-Stack Developer',
-    url: process.env.NEXT_PUBLIC_SITE_URL || 'https://khaledbinaziz.dev',
-    image: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://khaledbinaziz.dev'}/khaled_bin_aziz.jpg`,
+    jobTitle: 'Web App and AI Developer',
+    url: personalInfo.siteUrl,
+    image: `${personalInfo.siteUrl}/khaled_bin_aziz.png`,
     sameAs: [
       'https://github.com/khaleedbinaziz1',
       'https://www.linkedin.com/in/khaledbinaziz/',

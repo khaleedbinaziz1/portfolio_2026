@@ -1,0 +1,48 @@
+/** `built` apps are free beta downloads in public/downloads; `hidden` ones are not shown. Set `next` to list one as planned. */
+export const apps = [
+  {
+    id: 'haul',
+    status: 'built',
+    name: 'Haul',
+    kind: 'Move apps to an external drive',
+    title: 'Get your Mac’s space back',
+    text: 'Move large apps, developer data and folders to an external drive, and keep opening them as usual.',
+    points: ['See what takes the most space', 'Every file is compared before the original goes to Trash', 'Move several things at once', 'Bring anything back any time'],
+  },
+  {
+    id: 'knock',
+    status: 'built',
+    name: 'Knock',
+    kind: 'Meeting alerts you can’t miss',
+    title: 'Never join a call late again',
+    text: 'Knock covers your screen just before a meeting starts, with one button to join the call.',
+    points: ['Works with the calendars in your Mac’s Calendar app', 'Join Zoom, Meet and Teams calls', 'Snooze or dismiss in one click', 'Your calendar stays on your Mac'],
+  },
+  {
+    id: 'shelf',
+    status: 'built',
+    name: 'Shelf',
+    kind: 'Clipboard manager for Mac',
+    title: 'Keep what you copy within reach',
+    text: 'Shelf keeps what you copy and drops it down from the top of your screen, ready to paste again.',
+    points: ['Text, links, colours, pictures and files', 'Search finds words inside screenshots', 'Recognised API keys are hidden and deleted after 5 minutes', 'Stays on your Mac, not yet encrypted'],
+  },
+  {
+    id: 'hop',
+    status: 'hidden',
+    name: 'Hop',
+    kind: 'Windows to your monitor',
+    title: 'Plug in a monitor, send windows across',
+    text: 'Pick which windows should move when you connect a display.',
+    points: [],
+  },
+  {
+    id: 'flip',
+    status: 'hidden',
+    name: 'Flip',
+    kind: 'Mouse and trackpad scrolling',
+    title: 'Natural trackpad, classic mouse',
+    text: 'Set the scroll direction for your mouse without changing your trackpad.',
+    points: [],
+  },
+];

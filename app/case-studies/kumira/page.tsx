@@ -83,22 +83,6 @@ const KumiraCaseStudy = () => {
             >
               Revolutionizing boat travel in Bangladesh with digital ticketing, real-time schedules, and seamless payment integration.
             </motion.p>
-            
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-            >
-              <Link 
-                href="https://kumiraguptachara.com/" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-lg font-semibold transition-all duration-300 hover:scale-105 text-white shadow-lg hover:shadow-xl"
-                style={{ backgroundColor: primaryColor }}
-              >
-                Visit Website <FaExternalLinkAlt className="text-sm" />
-              </Link>
-            </motion.div>
           </div>
             </div>
       </section>
@@ -473,15 +457,6 @@ const KumiraCaseStudy = () => {
       {/* Footer */}
       <footer className="py-16 border-t border-gray-200 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <Link 
-            href="https://kumiraguptachara.com/" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            className="text-2xl md:text-3xl font-bold mb-4 inline-block transition-colors hover:opacity-80"
-            style={{ color: primaryColor }}
-          >
-            kumiraguptachara.com
-          </Link>
           <p className="text-gray-600 max-w-2xl mx-auto text-base">
             Transforming water travel in Bangladesh with modern technology and user-centered design.
           </p>

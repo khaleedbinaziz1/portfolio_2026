@@ -56,7 +56,7 @@ export default function Experience() {
   return (
     <section id="experience" className="k-section k-exp">
       <SectionHead
-        n="03"
+        n="02"
         label="Experience & education"
         title={[
           <>

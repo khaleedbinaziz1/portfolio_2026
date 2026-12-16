@@ -1,60 +1,49 @@
-'use client';
-
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { apps } from '@/data/apps';
 import { personalInfo } from '@/data/personal';
-import { SECTIONS } from '@/components/site/store';
-import AsciiField from '@/components/site/AsciiField';
-import Clock from '@/components/site/Clock';
 
-export default function Footer() {
-  const isHome = usePathname() === '/';
-  const year = new Date().getFullYear();
-
+export default function Footer({ de }: { de?: boolean }) {
+  const t = (en: string, german: string) => (de ? german : en);
+  const home = de ? '/de' : '/';
   return (
-    <footer className="k-footer">
-      <AsciiField />
-
-      <div className="k-footer__inner">
-        <div className="k-footer__top">
-          <nav className="k-footer__nav" aria-label="Footer">
-            {SECTIONS.map((s) => (
-              <a key={s.id} href={isHome ? `#${s.id}` : `/#${s.id}`} className="k-underline">
-                {s.label}
-              </a>
+    <footer className="h-footer">
+      <div className="h-wrap h-footer__grid">
+        <div className="h-footer__brand">
+          <b>Khaled Bin Aziz</b>
+          <p>{t('Mac apps that do one job well. Made by an independent developer.', 'Mac-Apps, die eine Sache richtig gut machen. Von einem unabhängigen Entwickler.')}</p>
+          <a href={`${home}#apps`} className="h-btn h-btn--light h-btn--sm">
+            {t('Download free', 'Kostenlos laden')}
+          </a>
+        </div>
+        <div>
+          <h4>Apps</h4>
+          <ul>
+            {apps.filter((a) => a.status !== 'hidden' && (!de || a.status === 'built')).map((a) => (
+              <li key={a.id}><Link href={!de && a.status === 'built' ? `/apps/${a.id}` : `${home}#${a.id}`}>{a.name}</Link></li>
             ))}
-            <Link href="/resources" className="k-underline">
-              Resources
-            </Link>
-          </nav>
-          <nav className="k-footer__nav" aria-label="Social">
-            <a href={personalInfo.github} target="_blank" rel="noreferrer" className="k-underline">
-              GitHub
-            </a>
-            <a href={personalInfo.linkedin} target="_blank" rel="noreferrer" className="k-underline">
-              LinkedIn
-            </a>
-            <a href={`mailto:${personalInfo.email}`} className="k-underline">
-              Email
-            </a>
-          </nav>
-          <button type="button" className="k-footer__top-btn" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-            Back to top <span aria-hidden>↑</span>
-          </button>
+          </ul>
         </div>
-
-        <div className="k-footer__word" aria-hidden>
-          <span>Khaled</span>
-          <em>Bin Aziz</em>
+        <div>
+          <h4>{t('More', 'Mehr')}</h4>
+          <ul>
+            <li><Link href="/about">{t('About', 'Über mich')}</Link></li>
+            <li><Link href="/hire">{t('Hire me', 'Zusammenarbeiten')}</Link></li>
+            <li><Link href="/resources">{t('Student resources', 'Lernmaterial')}</Link></li>
+          </ul>
         </div>
-
-        <div className="k-footer__bottom">
-          <span>© {year} Khaled Bin Aziz</span>
-          <span>
-            Chattogram, BD · <Clock />
-          </span>
-          <span>Designed &amp; engineered by hand</span>
+        <div>
+          <h4>{t('Contact', 'Kontakt')}</h4>
+          <ul>
+            <li><a href={`mailto:${personalInfo.email}`}>{t('Email', 'E-Mail')}</a></li>
+            <li><a href={personalInfo.github} target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href={personalInfo.linkedin} target="_blank" rel="noreferrer">LinkedIn</a></li>
+          </ul>
         </div>
+      </div>
+      <div className="h-wrap h-footer__base">
+        <span>© {new Date().getFullYear()} Khaled Bin Aziz · Chattogram, Bangladesh</span>
+        <Link href="/privacy">{t('Privacy', 'Datenschutz')}</Link>
+        <Link href={de ? '/' : '/de'} hrefLang={de ? 'en' : 'de'}>{de ? 'English' : 'Deutsch'}</Link>
       </div>
     </footer>
   );

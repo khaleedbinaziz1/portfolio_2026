@@ -1,5 +1,6 @@
 export const personalInfo = {
   name: 'Khaled Bin Aziz',
+  siteUrl: 'https://www.khaledbinaziz.com',
   title: 'Software Engineer • Educator • Builder',
   location: 'Kolpolok Abashik, Chittagong, Bangladesh',
   email: 'khaleedbinaziz@gmail.com',
