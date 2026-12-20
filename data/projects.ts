@@ -68,12 +68,10 @@ export const projects: Project[] = [
     title: 'Better-e-mart — E-commerce',
     name: 'Better-e-mart',
     category: 'E-commerce',
-    domain: 'betteremart.com',
     description: 'Complete e-commerce solution with product management, user accounts and order processing.',
     longDescription:
       'E-commerce platform with a responsive storefront, smart search and filtering, reusable components, an analytics dashboard and order management.',
     tech: ['Next.js', 'Redux', 'Node.js', 'MongoDB', 'Firebase Auth', 'Tailwind CSS'],
-    live: 'https://betteremart.com/',
     github: '#',
     featured: true,
     image: '/images/better.png',
