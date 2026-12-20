@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
+import HaulMock from '@/components/HaulMock';
 import { apps, buyHref } from '@/data/apps';
 import { appPages } from '@/data/appPages';
 import { guides } from '@/data/guides';
@@ -35,6 +36,9 @@ export default async function AppPage({ params }: Props) {
   if (!page || !app) notFound();
 
   const url = `${personalInfo.siteUrl}/apps/${id}`;
+  const built = apps.filter((a) => a.status === 'built');
+  const at = built.findIndex((a) => a.id === id);
+  const related = [1, 2, 3, 4].map((n) => built[(at + n) % built.length]);
   const jsonLd = [
     {
       '@context': 'https://schema.org',
@@ -69,48 +73,80 @@ export default async function AppPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Navigation />
       <main>
-        <section className="h-wrap h-hero">
-          <Image src={`/apps/${id}.png`} alt={`${app.name} app icon`} width={96} height={96} priority />
-          <p className="h-kicker">{app.name} · {app.kind}</p>
-          <h1>{page.heading}</h1>
-          <p className="h-lede">{app.text}</p>
-          <div className="h-ctas">
-            <a href={`/downloads/${app.name}.zip`} download className="h-btn h-btn--solid">
-              {app.price ? `Try ${app.name} free` : `Download ${app.name} free`}
-            </a>
-            {app.price && (
-              <a href={buyHref(app)} className="h-btn h-btn--light">
-                {app.buy ? `Buy for ${app.price}` : 'Email me when buying opens'}
+        <section className={`h-wrap h-product h-tone--${id}`}>
+          <div className="h-in">
+            <div className="h-product__name">
+              <Image src={`/apps/${id}.png`} alt={`${app.name} app icon`} width={64} height={64} priority />
+              <p><b>{app.name}</b><span>{app.kind}</span></p>
+            </div>
+            <h1>{page.heading}</h1>
+            <p className="h-lede">{app.text}</p>
+            <div className="h-ctas">
+              <a href={`/downloads/${app.name}.zip`} download className="h-btn h-btn--solid">
+                {app.price ? `Try ${app.name} free` : `Download ${app.name} free`}
               </a>
+              {app.price && (
+                <a href={buyHref(app)} className="h-btn">
+                  {app.buy ? `Buy for ${app.price}` : 'Email me when buying opens'}
+                </a>
+              )}
+            </div>
+            <p className="h-meta">{app.price ? `Beta · ${app.price} once` : 'Free beta'} · macOS {app.mac ?? 14} or later · Apple silicon and Intel</p>
+          </div>
+          <div className="h-product__stage h-in">
+            {page.shot ? (
+              <Image
+                className={page.shot.width < 700 ? 'h-product__panel' : 'h-product__window'}
+                {...page.shot}
+                alt={page.shot.alt}
+                sizes="(max-width: 900px) 90vw, 600px"
+                priority
+              />
+            ) : (
+              <HaulMock />
             )}
           </div>
-          <p className="h-lede">{app.price ? `Beta · ${app.price} once` : 'Free beta'} · macOS {app.mac ?? 14} or later · Apple silicon and Intel</p>
         </section>
 
-        {page.shot && (
-          <div className="h-wrap h-block">
-            <Image className="h-feature__shot" style={page.shot.width < 700 ? { maxWidth: 320, margin: '0 auto', display: 'block' } : undefined} src={page.shot.src} alt={page.shot.alt} width={page.shot.width} height={page.shot.height} />
-          </div>
-        )}
-
-        <section className="h-wrap h-block h-legal">
-          <h2>How {app.name} works</h2>
-          <ul className="h-points">
+        <section className="h-wrap h-section">
+          <h2 className="h-title">How {app.name} works</h2>
+          <ol className="h-steps">
+            {page.steps.map(([title, text], i) => (
+              <li key={title}>
+                <span className="h-steps__n">{i + 1}</span>
+                <h3>{title}</h3>
+                <p>{text}</p>
+              </li>
+            ))}
+          </ol>
+          <ul className="h-features">
             {app.points.map((t) => (
               <li key={t}>{t}</li>
             ))}
           </ul>
-          {page.steps.map(([title, text]) => (
-            <section key={title}>
-              <h3>{title}</h3>
-              <p className="h-lede">{text}</p>
-            </section>
-          ))}
-          <h3>First time you open it</h3>
-          <p className="h-lede">
-            {app.name} is not yet notarized by Apple. Open it once, then go to System Settings, Privacy &amp; Security, and click
-            Open Anyway. The steps are also inside the download.
+          <p className="h-note">
+            <b>First time you open it:</b> {app.name} is not yet notarized by Apple. Open it once, then go to System Settings,
+            Privacy &amp; Security, and click Open Anyway. The steps are also inside the download.
           </p>
+        </section>
+
+        <section className="h-wrap h-section h-faq h-faq--split">
+          <div>
+            <h2 className="h-title">Questions</h2>
+            {guides.filter((g) => g.app === id).map((g) => (
+              <p key={g.slug} className="h-guide">
+                Guide: <Link href={`/guides/${g.slug}`} lang={g.lang}>{g.title}</Link>
+              </p>
+            ))}
+          </div>
+          <div>
+            {page.faq.map(([q, answer]) => (
+              <details key={q}>
+                <summary>{q}</summary>
+                <p>{answer}</p>
+              </details>
+            ))}
+          </div>
         </section>
 
         <div className="h-wrap">
@@ -122,27 +158,20 @@ export default async function AppPage({ params }: Props) {
             </div>
             <a href={`/downloads/${app.name}.zip`} download className="h-btn h-btn--solid">{app.price ? 'Try free' : 'Download'}</a>
           </aside>
-          {guides.filter((g) => g.app === id).map((g) => (
-            <p key={g.slug} className="h-lede h-guide">
-              Guide: <Link href={`/guides/${g.slug}`} lang={g.lang}>{g.title}</Link>
-            </p>
-          ))}
         </div>
 
-        <section className="h-wrap h-block h-faq">
-          <h2>Questions</h2>
-          {page.faq.map(([q, answer]) => (
-            <details key={q}>
-              <summary>{q}</summary>
-              <p>{answer}</p>
-            </details>
-          ))}
-          <p className="h-lede">
-            More apps:{' '}
-            {apps.filter((a) => a.status === 'built' && a.id !== id).map((a) => (
-              <Link key={a.id} href={`/apps/${a.id}`} style={{ marginRight: 16, textDecoration: 'underline' }}>{a.name}: {a.kind}</Link>
+        <section className="h-wrap h-section">
+          <h2 className="h-title h-title--sm">More apps</h2>
+          <div className="h-more">
+            {related.map((a) => (
+              <Link key={a.id} href={`/apps/${a.id}`}>
+                <Image src={`/apps/${a.id}.png`} alt="" width={48} height={48} />
+                <b>{a.name}</b>
+                <span>{a.kind}</span>
+                <i>{a.price ?? 'Free'}</i>
+              </Link>
             ))}
-          </p>
+          </div>
         </section>
       </main>
       <Footer />

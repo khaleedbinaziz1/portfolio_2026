@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import AppGrid from '@/components/AppGrid';
+import HeroStage from '@/components/HeroStage';
 
 const title = 'Kleine Mac-Apps für den Alltag, ohne Abo';
 const description = 'Mac-Apps zum Verkleinern von Dateien, Diktieren, für E-Rechnungen, Speicherplatz und mehr. Kostenlos oder mit Testversion, ohne Konto.';
@@ -132,6 +133,8 @@ export default function GermanPage() {
             <a href="#apps" className="h-btn h-btn--solid">Kostenlos laden ↓</a>
           </div>
         </section>
+
+        <HeroStage />
 
         <AppGrid de={APPS} />
 

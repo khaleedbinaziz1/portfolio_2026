@@ -42,7 +42,7 @@ export default function AppGrid({ de }: { de?: Words[] }) {
                 const words = de?.find((w) => w.id === id);
                 const price = de ? words?.price : app.price;
                 return (
-                  <article key={id} id={id} className={`h-app h-app--${id}${g.wide === id ? ' h-app--wide' : ''}`}>
+                  <article key={id} id={id} className={`h-app h-app--${id} h-tone--${id}${g.wide === id ? ' h-app--wide' : ''}`}>
                     <div className="h-app__visual">
                       <Visual id={id} name={app.name} />
                     </div>

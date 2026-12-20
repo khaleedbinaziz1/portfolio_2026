@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import AppGrid from '@/components/AppGrid';
+import HeroStage from '@/components/HeroStage';
 import { apps } from '@/data/apps';
 import { personalInfo } from '@/data/personal';
 
@@ -55,6 +56,8 @@ export default function HomePage() {
             <li>Apple silicon and Intel</li>
           </ul>
         </section>
+
+        <HeroStage />
 
         <AppGrid />
 
