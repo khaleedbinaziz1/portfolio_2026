@@ -355,3 +355,20 @@ section[id], div[id], article[id] { scroll-margin-top: 72px; }
 @media (max-width: 900px) {
   .h-stage { height: 250px; margin-top: 48px; padding-top: 0; }
 }
+
+/* who is behind the apps */
+.h-maker { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); gap: clamp(28px, 4vw, 56px); align-items: center; padding: 0 clamp(20px, 4vw, 56px) 0 0; border-radius: 32px; border: 1px solid var(--k-line); background: linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015)); overflow: hidden; }
+.h-maker__photo { align-self: end; padding-top: 32px; background: radial-gradient(60% 55% at 50% 60%, rgba(122, 102, 255, 0.45), transparent 75%); }
+.h-maker__photo img { display: block; width: 100%; height: auto; -webkit-mask-image: linear-gradient(#000 80%, transparent); mask-image: linear-gradient(#000 80%, transparent); }
+.h-maker > div:last-child { padding: 40px 0; }
+.h-creds { list-style: none; display: grid; gap: 8px; margin-top: 20px; font-size: 15px; color: var(--k-paper-2); }
+.h-creds li::before { content: '✓'; margin-right: 10px; font-weight: 700; color: var(--k-accent); }
+.h-work__title { margin-top: 48px !important; }
+.h-byline { display: flex; align-items: center; gap: 12px; margin-top: 18px; font-size: 14px; color: var(--k-paper-3); }
+.h-byline img { border-radius: 50%; width: 44px; height: 44px; object-fit: cover; object-position: top; background: #1b1b24; }
+.h-byline a { color: var(--k-paper); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 900px) {
+  .h-maker { grid-template-columns: minmax(0, 1fr); padding: 0 24px; }
+  .h-maker__photo { max-width: 300px; margin: 0 auto -28px; width: 100%; }
+}
+#maker { padding-bottom: 96px; }

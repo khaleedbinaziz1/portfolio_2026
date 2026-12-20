@@ -12,6 +12,7 @@ export default function StructuredData() {
       'https://github.com/khaleedbinaziz1',
       'https://www.linkedin.com/in/khaledbinaziz/',
     ],
+    worksFor: { '@type': 'Organization', name: 'Pixentix' },
     alumniOf: {
       '@type': 'EducationalOrganization',
       name: 'East Delta University',

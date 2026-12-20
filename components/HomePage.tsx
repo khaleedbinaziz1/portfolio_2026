@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import AppGrid from '@/components/AppGrid';
+import Maker from '@/components/Maker';
 import HeroStage from '@/components/HeroStage';
 import { apps } from '@/data/apps';
 import { personalInfo } from '@/data/personal';
@@ -60,6 +61,8 @@ export default function HomePage() {
         <HeroStage />
 
         <AppGrid />
+
+        <Maker />
 
         <section className="h-wrap h-block h-faq">
           <h2>Before you buy</h2>

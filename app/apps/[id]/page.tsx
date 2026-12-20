@@ -158,6 +158,10 @@ export default async function AppPage({ params }: Props) {
             </div>
             <a href={`/downloads/${app.name}.zip`} download className="h-btn h-btn--solid">{app.price ? 'Try free' : 'Download'}</a>
           </aside>
+          <p className="h-byline">
+            <Image src="/khaled_bin_aziz.png" alt="" width={44} height={47} />
+            <span>Made by <Link href="/#maker">Khaled Bin Aziz</Link>, software engineer. Questions or bugs: <a href={`mailto:${personalInfo.email}`}>email me</a>.</span>
+          </p>
         </div>
 
         <section className="h-wrap h-section">

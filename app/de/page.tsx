@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import AppGrid from '@/components/AppGrid';
+import Maker from '@/components/Maker';
 import HeroStage from '@/components/HeroStage';
 
 const title = 'Kleine Mac-Apps für den Alltag, ohne Abo';
@@ -137,6 +138,8 @@ export default function GermanPage() {
         <HeroStage />
 
         <AppGrid de={APPS} />
+
+        <Maker de />
 
         <section className="h-wrap h-block h-faq">
           <h2>Häufige Fragen</h2>
