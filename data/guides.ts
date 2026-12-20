@@ -5,7 +5,7 @@ export const guides: {
 }[] = [
   {
     slug: 'compress-pdf-to-2mb-mac', app: 'squeeze',
-    title: 'How to compress a PDF to under 2 MB on a Mac',
+    title: 'How to compress a PDF to a specific size on a Mac (such as 2 MB)',
     description: 'Get a PDF under an upload limit on your Mac: the free way with Preview, and how to hit an exact size limit.',
     intro: 'Job portals, visa forms and e-mail often reject large files. Here are two ways to get a PDF under the limit without uploading it to a website.',
     sections: [
@@ -23,6 +23,17 @@ export const guides: {
       ['Free: record with macOS', 'Press Shift, Command and 5 to record the screen. It does not zoom, so you would add zooms by hand in a video editor.'],
       ['Automatic zoom', 'Closeup notes where you click while it records and adds the zooms when it saves the video. It records the main screen and needs macOS 15 or later.'],
       ['A good demo', 'Close unrelated windows, move the pointer slowly and pause for a second after each click.'],
+    ],
+  },
+  {
+    slug: 'screen-studio-alternative-one-time', app: 'closeup',
+    title: 'A simple Screen Studio alternative with a one-time price',
+    description: 'Want zoom-on-click screen recording without a subscription? What Closeup does, what it leaves out, and when to pick something else.',
+    intro: 'Screen Studio is a polished recorder with much more than zooming. If all you need is a demo that zooms where you click, a smaller tool may be enough.',
+    sections: [
+      ['What Closeup does', 'It records your main screen, notes where you click and adds the zooms when it saves the video. It costs $39 once, with a 7-day free trial, and needs macOS 15 or later.'],
+      ['What it does not do', 'This beta is for silent demos. It has no webcam overlay, no timeline editor, no captions and no background styling.'],
+      ['When to choose something else', 'If you need narration, camera, editing or smooth cursor effects, choose a fuller recorder such as Screen Studio, and check its current price on its own site.'],
     ],
   },
   {

@@ -55,9 +55,9 @@ export const appPages: Record<string, {
     ],
   },
   squeeze: {
-    seoTitle: 'Compress PDF, Photo and Video to a Size on Mac: Squeeze',
-    description: 'Make a PDF, image or video smaller than a size limit, on your Mac. Nothing is uploaded and originals stay untouched.',
-    heading: 'Compress files to a size limit on Mac',
+    seoTitle: 'Compress PDF to a Specific Size on Mac: Squeeze ($29 once)',
+    description: 'Set a size like 2 MB and Squeeze compresses your PDF, photo or video to fit, on your Mac. No upload, no subscription. Free for 15 files.',
+    heading: 'Compress a PDF to a specific size on Mac',
     shot: { src: '/apps/squeeze-dark.png', width: 1440, height: 1104, alt: 'Squeeze window showing files before and after with the space saved' },
     steps: [
       ['Set the size', 'Pick 1, 2, 5, 10 or 25 MB, or type your own.'],
@@ -71,9 +71,9 @@ export const appPages: Record<string, {
     ],
   },
   murmur: {
-    seoTitle: 'Private Dictation App for Mac: Murmur ($29 once)',
-    description: 'Dictate into any app on your Mac. Murmur uses on-device speech recognition only, in English and German.',
-    heading: 'Offline dictation for Mac',
+    seoTitle: 'Mac Dictation App Without a Subscription: Murmur ($29 once)',
+    description: 'Offline dictation for Mac with a one-time price. On-device speech recognition in English and German, pasted into any app. 7-day free trial.',
+    heading: 'Offline Mac dictation without a subscription',
     shot: { src: '/apps/murmur-dark.png', width: 600, height: 580, alt: 'Murmur panel with language choice and Start Dictating button' },
     steps: [
       ['Allow microphone, speech and Accessibility', 'Accessibility is needed to paste the text for you.'],
@@ -87,7 +87,7 @@ export const appPages: Record<string, {
   },
   closeup: {
     seoTitle: 'Screen Recorder with Auto Zoom for Mac: Closeup ($39 once)',
-    description: 'Record your Mac screen and get a video that zooms in on every click. For demos and tutorials.',
+    description: 'A simple Mac screen recorder that zooms in on your clicks. One-time price, no subscription. 7-day free trial.',
     heading: 'A screen recorder that zooms on clicks',
     shot: { src: '/apps/closeup-dark.png', width: 600, height: 556, alt: 'Closeup panel with Start Recording button' },
     steps: [
@@ -133,9 +133,9 @@ export const appPages: Record<string, {
     ],
   },
   belegfach: {
-    seoTitle: 'XRechnung and ZUGFeRD Viewer for Mac: Belegfach (€39 once)',
-    description: 'Open, file and export German e-invoices on your Mac. Reads XRechnung and ZUGFeRD. Works offline.',
-    heading: 'XRechnung and ZUGFeRD on your Mac',
+    seoTitle: 'XRechnung öffnen am Mac: Belegfach, Viewer und Ablage (€39)',
+    description: 'XRechnung und ZUGFeRD am Mac öffnen, nach Lieferant ablegen und als CSV exportieren. Offline, einmalig 39 €, 7 Tage testen.',
+    heading: 'XRechnung und ZUGFeRD am Mac öffnen',
     shot: { src: '/apps/belegfach-dark.png', width: 1560, height: 984, alt: 'Belegfach table of filed e-invoices with supplier, date and amount' },
     steps: [
       ['Drop invoices', 'XML files or ZUGFeRD PDFs.'],
