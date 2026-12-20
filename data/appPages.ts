@@ -71,7 +71,7 @@ export const appPages: Record<string, {
     ],
   },
   murmur: {
-    seoTitle: 'Private Dictation App for Mac: Murmur',
+    seoTitle: 'Private Dictation App for Mac: Murmur ($29 once)',
     description: 'Dictate into any app on your Mac. Murmur uses on-device speech recognition only, in English and German.',
     heading: 'Offline dictation for Mac',
     shot: { src: '/apps/murmur-shot.png', width: 600, height: 516, alt: 'Murmur panel with language choice and Start Dictating button' },
@@ -86,7 +86,7 @@ export const appPages: Record<string, {
     ],
   },
   closeup: {
-    seoTitle: 'Screen Recorder with Auto Zoom for Mac: Closeup',
+    seoTitle: 'Screen Recorder with Auto Zoom for Mac: Closeup ($39 once)',
     description: 'Record your Mac screen and get a video that zooms in on every click. For demos and tutorials.',
     heading: 'A screen recorder that zooms on clicks',
     shot: { src: '/apps/closeup-shot.png', width: 600, height: 492, alt: 'Closeup panel with Start Recording button' },
@@ -102,7 +102,7 @@ export const appPages: Record<string, {
     ],
   },
   snapmark: {
-    seoTitle: 'Screenshot Markup Tool for Mac: Snapmark',
+    seoTitle: 'Screenshot Markup Tool for Mac: Snapmark ($19 once)',
     description: 'Capture part of your Mac screen, add arrows and boxes, pixelate private details, then copy or save.',
     heading: 'Mark up screenshots on Mac',
     shot: { src: '/apps/snapmark-shot.png', width: 1720, height: 1264, alt: 'Snapmark editor with an arrow and a box on a screenshot' },
@@ -117,7 +117,7 @@ export const appPages: Record<string, {
     ],
   },
   filed: {
-    seoTitle: 'Rename Scanned Receipts Automatically on Mac: Filed',
+    seoTitle: 'Rename Scanned Receipts Automatically on Mac: Filed ($19 once)',
     description: 'Filed reads receipts and invoices on your Mac and suggests file names with date, sender and amount.',
     heading: 'Rename receipts and invoices automatically',
     shot: { src: '/apps/filed-shot.png', width: 1400, height: 1024, alt: 'Filed window with suggested names for two receipts' },
@@ -133,7 +133,7 @@ export const appPages: Record<string, {
     ],
   },
   belegfach: {
-    seoTitle: 'XRechnung and ZUGFeRD Viewer for Mac: Belegfach',
+    seoTitle: 'XRechnung and ZUGFeRD Viewer for Mac: Belegfach (€39 once)',
     description: 'Open, file and export German e-invoices on your Mac. Reads XRechnung and ZUGFeRD. Works offline.',
     heading: 'XRechnung and ZUGFeRD on your Mac',
     shot: { src: '/apps/belegfach-shot.png', width: 1560, height: 984, alt: 'Belegfach table of filed e-invoices with supplier, date and amount' },

@@ -21,8 +21,8 @@ export default function OgImage() {
       >
         <div style={{ display: 'flex', fontSize: 32 }}>Khaled Bin Aziz</div>
         <div style={{ display: 'flex', flexDirection: 'column', fontSize: 80, lineHeight: 1.1 }}>
-          <span>Mac apps that fix</span>
-          <span style={{ color: '#3b35e8' }}>everyday annoyances.</span>
+          <span>Mac apps you</span>
+          <span style={{ color: '#3b35e8' }}>buy once.</span>
         </div>
         <div style={{ display: 'flex', fontSize: 28 }}>www.khaledbinaziz.com</div>
       </div>

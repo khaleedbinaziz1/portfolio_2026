@@ -15,9 +15,10 @@ export default function Navigation({ de }: NavigationProps) {
         </Link>
         <nav aria-label="Primary">
           <Link href={de ? '/de#apps' : '/#apps'}>Apps</Link>
-          <Link href="/about">{de ? 'Über mich' : 'About'}</Link>
+          <Link href="/pricing">{de ? 'Preise' : 'Pricing'}</Link>
+          <Link href="/guides" className="h-nav__guides">{de ? 'Anleitungen' : 'Guides'}</Link>
           <Link href={de ? '/de#apps' : '/#apps'} className="h-btn h-btn--solid h-btn--sm">
-            {de ? 'Laden' : 'Download'}
+            {de ? 'Apps laden' : 'Get the apps'}
           </Link>
         </nav>
       </div>

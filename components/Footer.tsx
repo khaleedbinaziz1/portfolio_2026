@@ -12,11 +12,11 @@ export default function Footer({ de }: { de?: boolean }) {
           <b>Khaled Bin Aziz</b>
           <p>{t('Mac apps that do one job well. Made by an independent developer.', 'Mac-Apps, die eine Sache richtig gut machen. Von einem unabhängigen Entwickler.')}</p>
           <a href={`${home}#apps`} className="h-btn h-btn--light h-btn--sm">
-            {t('Download free', 'Kostenlos laden')}
+            {t('Get the apps', 'Apps laden')}
           </a>
         </div>
         <div>
-          <h4>Apps</h4>
+          <p className="h-footer__h">Apps</p>
           <ul>
             {apps.filter((a) => a.status !== 'hidden' && (!de || a.status === 'built')).map((a) => (
               <li key={a.id}><Link href={!de && a.status === 'built' ? `/apps/${a.id}` : `${home}#${a.id}`}>{a.name}</Link></li>
@@ -24,15 +24,15 @@ export default function Footer({ de }: { de?: boolean }) {
           </ul>
         </div>
         <div>
-          <h4>{t('More', 'Mehr')}</h4>
+          <p className="h-footer__h">{t('More', 'Mehr')}</p>
           <ul>
             <li><Link href="/about">{t('About', 'Über mich')}</Link></li>
-            <li><Link href="/hire">{t('Hire me', 'Zusammenarbeiten')}</Link></li>
-            <li><Link href="/resources">{t('Student resources', 'Lernmaterial')}</Link></li>
+            <li><Link href="/pricing">{t('Pricing', 'Preise')}</Link></li>
+            <li><Link href="/guides">{t('Guides', 'Anleitungen')}</Link></li>
           </ul>
         </div>
         <div>
-          <h4>{t('Contact', 'Kontakt')}</h4>
+          <p className="h-footer__h">{t('Contact', 'Kontakt')}</p>
           <ul>
             <li><a href={`mailto:${personalInfo.email}`}>{t('Email', 'E-Mail')}</a></li>
             <li><a href={personalInfo.github} target="_blank" rel="noreferrer">GitHub</a></li>

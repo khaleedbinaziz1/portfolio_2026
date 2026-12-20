@@ -6,6 +6,7 @@ import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import { apps, buyHref } from '@/data/apps';
 import { appPages } from '@/data/appPages';
+import { guides } from '@/data/guides';
 import { personalInfo } from '@/data/personal';
 
 type Props = { params: Promise<{ id: string }> };
@@ -111,6 +112,22 @@ export default async function AppPage({ params }: Props) {
             Open Anyway. The steps are also inside the download.
           </p>
         </section>
+
+        <div className="h-wrap">
+          <aside className="h-offerbox">
+            <Image src={`/apps/${id}.png`} alt="" width={64} height={64} />
+            <div>
+              <b>{app.price ? `${app.name}, ${app.price} once` : `${app.name} is free`}</b>
+              <p>{app.price ? 'Try it first. No subscription, no account.' : 'No account needed.'}</p>
+            </div>
+            <a href={`/downloads/${app.name}.zip`} download className="h-btn h-btn--solid">{app.price ? 'Try free' : 'Download'}</a>
+          </aside>
+          {guides.filter((g) => g.app === id).map((g) => (
+            <p key={g.slug} className="h-lede h-guide">
+              Guide: <Link href={`/guides/${g.slug}`} lang={g.lang}>{g.title}</Link>
+            </p>
+          ))}
+        </div>
 
         <section className="h-wrap h-block h-faq">
           <h2>Questions</h2>

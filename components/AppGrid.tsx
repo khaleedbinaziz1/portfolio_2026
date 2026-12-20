@@ -52,7 +52,7 @@ export default function AppGrid({ de }: { de?: Words[] }) {
                         <h3>{app.name}</h3>
                         <span className={price ? 'h-price' : 'h-price h-price--free'}>{price ?? t('Free', 'Gratis')}</span>
                       </div>
-                      <h4>{words?.title ?? app.title}</h4>
+                      <p className="h-app__title">{words?.title ?? app.title}</p>
                       <p>{words?.text ?? app.text}</p>
                       <div className="h-app__actions">
                         <a href={`/downloads/${app.name}.zip`} download className="h-btn h-btn--sm h-btn--solid">

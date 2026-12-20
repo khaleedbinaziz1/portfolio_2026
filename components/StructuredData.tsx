@@ -5,19 +5,13 @@ export default function StructuredData() {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: 'Khaled Bin Aziz',
-    jobTitle: 'Web App and AI Developer',
+    jobTitle: 'Mac app developer',
     url: personalInfo.siteUrl,
     image: `${personalInfo.siteUrl}/khaled_bin_aziz.png`,
     sameAs: [
       'https://github.com/khaleedbinaziz1',
       'https://www.linkedin.com/in/khaledbinaziz/',
     ],
-    email: 'khaleedbinaziz@gmail.com',
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: 'Chittagong',
-      addressCountry: 'Bangladesh',
-    },
     alumniOf: {
       '@type': 'EducationalOrganization',
       name: 'East Delta University',
