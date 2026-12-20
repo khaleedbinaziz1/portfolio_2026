@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
-import { apps } from '@/data/apps';
+import { apps, buyHref } from '@/data/apps';
 import { appPages } from '@/data/appPages';
 import { personalInfo } from '@/data/personal';
 
@@ -42,10 +42,10 @@ export default async function AppPage({ params }: Props) {
       description: page.description,
       url,
       image: `${personalInfo.siteUrl}/apps/${id}.png`,
-      operatingSystem: 'macOS 14 or later',
+      operatingSystem: `macOS ${app.mac ?? 14} or later`,
       applicationCategory: 'UtilitiesApplication',
       downloadUrl: `${personalInfo.siteUrl}/downloads/${app.name}.zip`,
-      offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+      offers: { '@type': 'Offer', price: app.price?.slice(1) ?? '0', priceCurrency: app.price?.startsWith('$') ? 'USD' : 'EUR' },
       author: { '@type': 'Person', name: personalInfo.name, url: personalInfo.siteUrl },
     },
     {
@@ -74,14 +74,21 @@ export default async function AppPage({ params }: Props) {
           <h1>{page.heading}</h1>
           <p className="h-lede">{app.text}</p>
           <div className="h-ctas">
-            <a href={`/downloads/${app.name}.zip`} download className="h-btn h-btn--solid">Download {app.name} free</a>
+            <a href={`/downloads/${app.name}.zip`} download className="h-btn h-btn--solid">
+              {app.price ? `Try ${app.name} free` : `Download ${app.name} free`}
+            </a>
+            {app.price && (
+              <a href={buyHref(app)} className="h-btn h-btn--light">
+                {app.buy ? `Buy for ${app.price}` : 'Email me when buying opens'}
+              </a>
+            )}
           </div>
-          <p className="h-lede">Free beta · macOS 14 or later · Apple silicon and Intel</p>
+          <p className="h-lede">{app.price ? `Beta · ${app.price} once` : 'Free beta'} · macOS {app.mac ?? 14} or later · Apple silicon and Intel</p>
         </section>
 
         {page.shot && (
           <div className="h-wrap h-block">
-            <Image className="h-feature__shot" src={page.shot.src} alt={page.shot.alt} width={page.shot.width} height={page.shot.height} />
+            <Image className="h-feature__shot" style={page.shot.width < 700 ? { maxWidth: 320, margin: '0 auto', display: 'block' } : undefined} src={page.shot.src} alt={page.shot.alt} width={page.shot.width} height={page.shot.height} />
           </div>
         )}
 

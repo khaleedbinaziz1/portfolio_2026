@@ -54,4 +54,144 @@ export const appPages: Record<string, {
       ['Is Shelf free?', 'It is free while in beta. A one-time purchase is planned later.'],
     ],
   },
+  squeeze: {
+    seoTitle: 'Compress PDF, Photo and Video to a Size on Mac: Squeeze',
+    description: 'Make a PDF, image or video smaller than a size limit, on your Mac. Nothing is uploaded and originals stay untouched.',
+    heading: 'Compress files to a size limit on Mac',
+    shot: { src: '/apps/squeeze-shot.png', width: 1440, height: 1104, alt: 'Squeeze window showing files before and after with the space saved' },
+    steps: [
+      ['Set the size', 'Pick 1, 2, 5, 10 or 25 MB, or type your own.'],
+      ['Drop your files', 'PDFs, photos, videos or whole folders.'],
+      ['Send the small copy', 'It is saved next to the original, or in a folder you choose.'],
+    ],
+    faq: [
+      ['Are my files uploaded?', 'No. Everything happens on your Mac.'],
+      ['Does a PDF keep its text?', 'When recompressing pictures is enough, yes. For very small limits pages become pictures, and Squeeze says so.'],
+      ['What does Squeeze cost?', '$29 once, no subscription. The download is a free trial of 15 files. Buying opens soon.'],
+    ],
+  },
+  murmur: {
+    seoTitle: 'Private Dictation App for Mac: Murmur',
+    description: 'Dictate into any app on your Mac. Murmur uses on-device speech recognition only, in English and German.',
+    heading: 'Offline dictation for Mac',
+    shot: { src: '/apps/murmur-shot.png', width: 600, height: 516, alt: 'Murmur panel with language choice and Start Dictating button' },
+    steps: [
+      ['Allow microphone, speech and Accessibility', 'Accessibility is needed to paste the text for you.'],
+      ['Press Option Command D', 'Speak normally.'],
+      ['Press it again', 'The text is pasted where your cursor is.'],
+    ],
+    faq: [
+      ['Does my voice leave my Mac?', 'No. Murmur only uses on-device recognition. If your Mac has none for a language, it will not send audio elsewhere.'],
+      ['What does Murmur cost?', '$29 once, no subscription. The download is a 7-day free trial. Buying opens soon.'],
+    ],
+  },
+  closeup: {
+    seoTitle: 'Screen Recorder with Auto Zoom for Mac: Closeup',
+    description: 'Record your Mac screen and get a video that zooms in on every click. For demos and tutorials.',
+    heading: 'A screen recorder that zooms on clicks',
+    shot: { src: '/apps/closeup-shot.png', width: 600, height: 492, alt: 'Closeup panel with Start Recording button' },
+    steps: [
+      ['Allow screen recording', 'macOS asks once.'],
+      ['Record', 'Click around as you normally would.'],
+      ['Stop and save', 'Closeup renders the zooms and saves the video.'],
+    ],
+    faq: [
+      ['Which Macs does it need?', 'macOS 15 or later.'],
+      ['Does it record sound?', 'This beta is for silent screen demos.'],
+      ['What does Closeup cost?', '$39 once, no subscription. The download is a 7-day free trial. Buying opens soon.'],
+    ],
+  },
+  snapmark: {
+    seoTitle: 'Screenshot Markup Tool for Mac: Snapmark',
+    description: 'Capture part of your Mac screen, add arrows and boxes, pixelate private details, then copy or save.',
+    heading: 'Mark up screenshots on Mac',
+    shot: { src: '/apps/snapmark-shot.png', width: 1720, height: 1264, alt: 'Snapmark editor with an arrow and a box on a screenshot' },
+    steps: [
+      ['Press Option Command S', 'Drag over the part you want.'],
+      ['Mark it up', 'Add arrows and boxes, or pixelate details.'],
+      ['Copy or save', 'Paste it straight into a chat or email.'],
+    ],
+    faq: [
+      ['Is pixelating safe for secrets?', 'It hides text from view. For passwords and other secrets, crop them out instead.'],
+      ['What does Snapmark cost?', '$19 once, no subscription. The download is a 7-day free trial. Buying opens soon.'],
+    ],
+  },
+  filed: {
+    seoTitle: 'Rename Scanned Receipts Automatically on Mac: Filed',
+    description: 'Filed reads receipts and invoices on your Mac and suggests file names with date, sender and amount.',
+    heading: 'Rename receipts and invoices automatically',
+    shot: { src: '/apps/filed-shot.png', width: 1400, height: 1024, alt: 'Filed window with suggested names for two receipts' },
+    steps: [
+      ['Drop files', 'PDFs or photos of receipts.'],
+      ['Check the names', 'Edit anything that was read wrongly.'],
+      ['Rename', 'Files are renamed in place and nothing is overwritten.'],
+    ],
+    faq: [
+      ['Is it always right?', 'No. Check every name before you rename.'],
+      ['Are my receipts uploaded?', 'No. The text is read on your Mac.'],
+      ['What does Filed cost?', '$19 once, no subscription. The download is a 7-day free trial. Buying opens soon.'],
+    ],
+  },
+  belegfach: {
+    seoTitle: 'XRechnung and ZUGFeRD Viewer for Mac: Belegfach',
+    description: 'Open, file and export German e-invoices on your Mac. Reads XRechnung and ZUGFeRD. Works offline.',
+    heading: 'XRechnung and ZUGFeRD on your Mac',
+    shot: { src: '/apps/belegfach-shot.png', width: 1560, height: 984, alt: 'Belegfach table of filed e-invoices with supplier, date and amount' },
+    steps: [
+      ['Drop invoices', 'XML files or ZUGFeRD PDFs.'],
+      ['They are read and filed', 'A copy goes into a folder by year and supplier.'],
+      ['Export', 'Save the list as CSV for your bookkeeping.'],
+    ],
+    faq: [
+      ['Is this a GoBD-compliant archive?', 'No. Belegfach is not certified. Ask your tax adviser how you must keep invoices.'],
+      ['Which language is the app?', 'German.'],
+      ['What does Belegfach cost?', '€39 once, no subscription. The download is a 7-day free trial. Buying opens soon.'],
+    ],
+  },
+  pause: {
+    seoTitle: 'Free Break Reminder for Mac: Pause',
+    description: 'A free menu bar break reminder for Mac that covers the screen with a countdown.',
+    heading: 'A free break reminder for Mac',
+    shot: { src: '/apps/pause-shot.png', width: 600, height: 700, alt: 'Pause panel with work and break lengths' },
+    steps: [
+      ['Pick your rhythm', 'Choose how long to work and how long to rest.'],
+      ['Carry on', 'Pause waits in the menu bar.'],
+      ['Take the break', 'The screen dims with a countdown. You can skip it.'],
+    ],
+    faq: [
+      ['Does it count time when I am away?', 'No. It starts again after you have been idle.'],
+      ['Is Pause free?', 'Yes, it is free.'],
+    ],
+  },
+  thock: {
+    seoTitle: 'Free Mechanical Keyboard Sounds for Mac: Thock',
+    description: 'Free keyboard sound app for Mac. Three sounds, a volume slider, and it never reads what you type.',
+    heading: 'Mechanical keyboard sounds for Mac',
+    shot: { src: '/apps/thock-shot.png', width: 600, height: 588, alt: 'Thock panel with sound choice and volume' },
+    steps: [
+      ['Allow Accessibility', 'Needed to notice that a key was pressed.'],
+      ['Pick a sound', 'Thock, Click or Soft.'],
+      ['Type', 'Switch it off any time from the menu bar.'],
+    ],
+    faq: [
+      ['Does it record what I type?', 'No. It only notices that a key went down.'],
+      ['Is Thock free?', 'Yes, it is free.'],
+    ],
+  },
+  ringlog: {
+    seoTitle: 'FRITZ!Box Anrufliste auf dem Mac: Ringlog (Free Beta)',
+    description: 'See your FRITZ!Box call list on your Mac, including missed calls. Free beta, app in German.',
+    heading: 'Your FRITZ!Box call list on Mac',
+    shot: { src: '/apps/ringlog-shot.png', width: 1320, height: 1024, alt: 'Ringlog table of incoming, outgoing and missed calls' },
+    steps: [
+      ['Enter your box address and login', 'Usually fritz.box.'],
+      ['Load the calls', 'The list comes straight from your router.'],
+      ['Filter', 'Show only missed calls.'],
+    ],
+    faq: [
+      ['Is this from AVM?', 'No. Ringlog is not made or endorsed by AVM.'],
+      ['Is it tested with every FRITZ!Box?', 'Not yet. It is an early beta, so tell me if your model does not work.'],
+      ['Is Ringlog free?', 'Yes, it is free.'],
+    ],
+  },
 };
