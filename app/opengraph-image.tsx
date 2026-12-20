@@ -15,14 +15,14 @@ export default function OgImage() {
           flexDirection: 'column',
           justifyContent: 'space-between',
           padding: 72,
-          background: '#f6f4ef',
-          color: '#141414',
+          background: '#07070a',
+          color: '#f5f5f7',
         }}
       >
         <div style={{ display: 'flex', fontSize: 32 }}>Khaled Bin Aziz</div>
         <div style={{ display: 'flex', flexDirection: 'column', fontSize: 80, lineHeight: 1.1 }}>
           <span>Mac apps you</span>
-          <span style={{ color: '#3b35e8' }}>buy once.</span>
+          <span style={{ color: '#a99cff' }}>buy once.</span>
         </div>
         <div style={{ display: 'flex', fontSize: 28 }}>www.khaledbinaziz.com</div>
       </div>
