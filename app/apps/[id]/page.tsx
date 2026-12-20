@@ -94,6 +94,11 @@ export default async function AppPage({ params }: Props) {
 
         <section className="h-wrap h-block h-legal">
           <h2>How {app.name} works</h2>
+          <ul className="h-points">
+            {app.points.map((t) => (
+              <li key={t}>{t}</li>
+            ))}
+          </ul>
           {page.steps.map(([title, text]) => (
             <section key={title}>
               <h3>{title}</h3>

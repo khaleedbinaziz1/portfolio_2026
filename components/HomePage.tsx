@@ -1,14 +1,12 @@
 import Image from 'next/image';
-import Link from 'next/link';
 import { MotionConfig } from 'framer-motion';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import AppMock from '@/components/AppMock';
-import HaulMock from '@/components/HaulMock';
-import { Progress, Tilt } from '@/components/motion';
+import AppGrid from '@/components/AppGrid';
+import { Progress } from '@/components/motion';
 import { FadeUp, ScrollText } from '@/components/site/Reveal';
-import { apps, buyHref } from '@/data/apps';
-import { appPages } from '@/data/appPages';
+import { apps } from '@/data/apps';
 import { personalInfo } from '@/data/personal';
 
 const notify = (name: string) =>
@@ -21,29 +19,7 @@ const FAQ = [
   ['Which Macs are supported?', 'macOS 14 or later (Closeup needs macOS 15), on Apple silicon and Intel.'],
 ];
 
-const built = apps.filter((a) => a.status === 'built');
 const next = apps.filter((a) => a.status === 'next');
-
-function AppIcon({ id, name, size }: { id: string; name: string; size: number }) {
-  return appPages[id] ? (
-    <Image src={`/apps/${id}.png`} alt="" width={size} height={size} />
-  ) : (
-    <span className={`h-icon h-icon--${id}`} style={{ width: size, height: size }} aria-hidden>
-      {name[0]}
-    </span>
-  );
-}
-
-function Shot({ shot }: { shot: { src: string; width: number; height: number; alt: string } }) {
-  return (
-    <Image
-      className="h-feature__shot"
-      style={shot.width < 700 ? { maxWidth: 320, margin: '0 auto', display: 'block' } : undefined}
-      {...shot}
-      alt={shot.alt}
-    />
-  );
-}
 
 export default function HomePage() {
   return (
@@ -62,55 +38,11 @@ export default function HomePage() {
               the apps. Some are free, the others come with a free trial.
             </p>
             <div className="h-ctas h-in">
-              <a href="#apps" className="h-btn h-btn--solid">Download free ↓</a>
+              <a href="#apps" className="h-btn h-btn--solid">See all 12 apps ↓</a>
             </div>
-            <ul className="h-dock h-in">
-              {apps.filter((a) => a.status !== 'hidden').map((a) => (
-                <li key={a.id}>
-                  <a href={`#${a.id}`}>
-                    <AppIcon id={a.id} name={a.name} size={64} />
-                    <span>{a.name}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
           </section>
 
-          <div id="apps" className="h-wrap h-features">
-            {built.map((a) => (
-              <section key={a.id} id={a.id} className={`h-feature h-feature--${a.id}`}>
-                <FadeUp className="h-feature__text" y={40}>
-                  <div className="h-feature__name">
-                    <AppIcon id={a.id} name={a.name} size={56} />
-                    <div>
-                      <h2>{a.name}</h2>
-                      <p>{a.kind}</p>
-                    </div>
-                  </div>
-                  <h3>{a.title}</h3>
-                  <p className="h-lede">{a.text}</p>
-                  <ul className="h-points">
-                    {a.points.map((t) => (
-                      <li key={t}>{t}</li>
-                    ))}
-                  </ul>
-                  <div className="h-ctas">
-                    <a href={`/downloads/${a.name}.zip`} download className="h-btn h-btn--light">{a.price ? `Try ${a.name} free` : `Download ${a.name}`}</a>
-                    {a.price && <a href={buyHref(a)} className="h-tag">{a.buy ? `Buy ${a.price}` : `${a.price} once · buying opens soon`}</a>}
-                    {!a.price && <span className="h-tag">Free</span>}
-                    <Link href={`/apps/${a.id}`} className="h-tag">How {a.name} works →</Link>
-                  </div>
-                </FadeUp>
-                <Tilt className="h-feature__visual">
-                  {a.id === 'haul' ? (
-                    <HaulMock />
-                  ) : (
-                    <Shot shot={appPages[a.id].shot!} />
-                  )}
-                </Tilt>
-              </section>
-            ))}
-          </div>
+          <AppGrid />
 
           {next.length > 0 && <section className="h-wrap h-next">
             <h2>Next on the bench</h2>

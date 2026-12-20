@@ -1,9 +1,7 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
-import HaulMock from '@/components/HaulMock';
-import { appPages } from '@/data/appPages';
+import AppGrid from '@/components/AppGrid';
 
 const title = 'Kleine Mac-Apps für den Alltag, ohne Abo';
 const description = 'Mac-Apps zum Verkleinern von Dateien, Diktieren, für E-Rechnungen, Speicherplatz und mehr. Kostenlos oder mit Testversion, ohne Konto.';
@@ -135,39 +133,7 @@ export default function GermanPage() {
           </div>
         </section>
 
-        <div id="apps" className="h-wrap h-features">
-          {APPS.map((a) => (
-            <section key={a.id} id={a.id} className={`h-feature h-feature--${a.id}`}>
-              <div>
-                <div className="h-feature__name">
-                  <Image src={`/apps/${a.id}.png`} alt="" width={56} height={56} />
-                  <h2>{a.name}</h2>
-                </div>
-                <h3>{a.title}</h3>
-                <p className="h-lede">{a.text}</p>
-                <ul className="h-points">
-                  {a.points.map((t) => (
-                    <li key={t}>{t}</li>
-                  ))}
-                </ul>
-                <div className="h-ctas">
-                  <a href={`/downloads/${a.name}.zip`} download className="h-btn h-btn--light">{a.name} laden</a>
-                  <span className="h-tag">{a.price ? `Testversion · ${a.price} einmalig, Verkauf startet bald` : 'Kostenlose Beta'}</span>
-                </div>
-              </div>
-              {a.id === 'haul' ? (
-                <HaulMock />
-              ) : (
-                <Image
-                  className="h-feature__shot"
-                  style={appPages[a.id].shot!.width < 700 ? { maxWidth: 320, margin: '0 auto', display: 'block' } : undefined}
-                  {...appPages[a.id].shot!}
-                  alt={`${a.name} auf dem Mac`}
-                />
-              )}
-            </section>
-          ))}
-        </div>
+        <AppGrid de={APPS} />
 
         <section className="h-wrap h-block h-faq">
           <h2>Häufige Fragen</h2>
