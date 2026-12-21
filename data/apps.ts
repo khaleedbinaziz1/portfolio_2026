@@ -12,8 +12,8 @@ export const apps: App[] = [
     id: 'squeeze',
     status: 'built',
     name: 'Squeeze',
-    price: '$29',
-    buy: '', // paste the Polar checkout link here
+    price: '$24',
+    buy: 'https://buy.polar.sh/polar_cl_EYK9i6NIbPHg01jewRjZtCEdSNuJSCvhvVCvm1tQkbu',
     kind: 'Make files fit a size limit',
     title: 'Get under the upload limit',
     text: 'Drop a PDF, photo or video and set a size. Squeeze makes a smaller copy that fits, on your Mac.',
@@ -24,7 +24,7 @@ export const apps: App[] = [
     status: 'built',
     name: 'Murmur',
     price: '$29',
-    buy: '', // paste the Polar checkout link here
+    buy: 'https://buy.polar.sh/polar_cl_NXRIx0qTMxTgiEtZW7I2eGsG7CPizMjwVmRyp0csCl5',
     kind: 'Dictation that stays on your Mac',
     title: 'Say it instead of typing it',
     text: 'Press Option Command D, speak, and the words are pasted where you were typing.',
@@ -34,8 +34,8 @@ export const apps: App[] = [
     id: 'closeup',
     status: 'built',
     name: 'Closeup',
-    price: '$39',
-    buy: '', // paste the Polar checkout link here
+    price: '$29',
+    buy: 'https://buy.polar.sh/polar_cl_b8vXt0iHQ8gNuUuPekKFsUJFxc5chSOjgshUp1DZBuc',
     mac: 15,
     kind: 'Screen recorder with automatic zoom',
     title: 'Demos that show where you clicked',
@@ -47,7 +47,7 @@ export const apps: App[] = [
     status: 'built',
     name: 'Snapmark',
     price: '$19',
-    buy: '', // paste the Polar checkout link here
+    buy: 'https://buy.polar.sh/polar_cl_JUArw7ILwH3yFbzeVIZasgD3yPiEKX7g1RXFV1Kw3hF',
     kind: 'Screenshot and markup',
     title: 'Point at what matters',
     text: 'Capture part of the screen, add arrows and boxes, hide private details, then copy or save.',
@@ -58,7 +58,7 @@ export const apps: App[] = [
     status: 'built',
     name: 'Filed',
     price: '$19',
-    buy: '', // paste the Polar checkout link here
+    buy: 'https://buy.polar.sh/polar_cl_qwzTzzfyCQrWAPI49mOg3SLlexbGg7xIwhmL12kC4lI',
     kind: 'Rename receipts by what is in them',
     title: 'Stop naming scans by hand',
     text: 'Filed reads a receipt or invoice and suggests a name with date, sender and amount. You check it, then rename.',
@@ -69,7 +69,7 @@ export const apps: App[] = [
     status: 'built',
     name: 'Belegfach',
     price: '€39',
-    buy: '', // paste the Polar checkout link here
+    buy: 'https://buy.polar.sh/polar_cl_Rx2RTKh6mfjC4pqA4GzFQxtrfLFNEbvf52sw41PaEdQ',
     kind: 'German e-invoices, read and filed',
     title: 'E-Rechnungen ohne Chaos',
     text: 'Reads XRechnung and ZUGFeRD invoices, files a copy by year and supplier, and exports a CSV. The app is in German.',

@@ -55,7 +55,7 @@ export const appPages: Record<string, {
     ],
   },
   squeeze: {
-    seoTitle: 'Compress PDF to a Specific Size on Mac: Squeeze ($29 once)',
+    seoTitle: 'Compress PDF to a Specific Size on Mac: Squeeze ($24 once)',
     description: 'Set a size like 2 MB and Squeeze compresses your PDF, photo or video to fit, on your Mac. No upload, no subscription. Free for 15 files.',
     heading: 'Compress a PDF to a specific size on Mac',
     shot: { src: '/apps/squeeze-dark.png', width: 1440, height: 1104, alt: 'Squeeze window showing files before and after with the space saved' },
@@ -67,7 +67,7 @@ export const appPages: Record<string, {
     faq: [
       ['Are my files uploaded?', 'No. Everything happens on your Mac.'],
       ['Does a PDF keep its text?', 'When recompressing pictures is enough, yes. For very small limits pages become pictures, and Squeeze says so.'],
-      ['What does Squeeze cost?', '$29 once, no subscription. The download is a free trial of 15 files. Buying opens soon.'],
+      ['What does Squeeze cost?', '$24 once, no subscription. The download is a free trial of 15 files. Buy it from the page: your license key arrives by email, and the launch offer (20% off) is applied for you.'],
     ],
   },
   murmur: {
@@ -82,11 +82,11 @@ export const appPages: Record<string, {
     ],
     faq: [
       ['Does my voice leave my Mac?', 'No. Murmur only uses on-device recognition. If your Mac has none for a language, it will not send audio elsewhere.'],
-      ['What does Murmur cost?', '$29 once, no subscription. The download is a 7-day free trial. Buying opens soon.'],
+      ['What does Murmur cost?', '$29 once, no subscription. The download is a 7-day free trial. Buy it from the page: your license key arrives by email, and the launch offer (20% off) is applied for you.'],
     ],
   },
   closeup: {
-    seoTitle: 'Screen Recorder with Auto Zoom for Mac: Closeup ($39 once)',
+    seoTitle: 'Screen Recorder with Auto Zoom for Mac: Closeup ($29 once)',
     description: 'A simple Mac screen recorder that zooms in on your clicks. One-time price, no subscription. 7-day free trial.',
     heading: 'A screen recorder that zooms on clicks',
     shot: { src: '/apps/closeup-dark.png', width: 600, height: 556, alt: 'Closeup panel with Start Recording button' },
@@ -98,7 +98,7 @@ export const appPages: Record<string, {
     faq: [
       ['Which Macs does it need?', 'macOS 15 or later.'],
       ['Does it record sound?', 'This beta is for silent screen demos.'],
-      ['What does Closeup cost?', '$39 once, no subscription. The download is a 7-day free trial. Buying opens soon.'],
+      ['What does Closeup cost?', '$29 once, no subscription. The download is a 7-day free trial. Buy it from the page: your license key arrives by email, and the launch offer (20% off) is applied for you.'],
     ],
   },
   snapmark: {
@@ -113,7 +113,7 @@ export const appPages: Record<string, {
     ],
     faq: [
       ['Is pixelating safe for secrets?', 'It hides text from view. For passwords and other secrets, crop them out instead.'],
-      ['What does Snapmark cost?', '$19 once, no subscription. The download is a 7-day free trial. Buying opens soon.'],
+      ['What does Snapmark cost?', '$19 once, no subscription. The download is a 7-day free trial. Buy it from the page: your license key arrives by email, and the launch offer (20% off) is applied for you.'],
     ],
   },
   filed: {
@@ -129,7 +129,7 @@ export const appPages: Record<string, {
     faq: [
       ['Is it always right?', 'No. Check every name before you rename.'],
       ['Are my receipts uploaded?', 'No. The text is read on your Mac.'],
-      ['What does Filed cost?', '$19 once, no subscription. The download is a 7-day free trial. Buying opens soon.'],
+      ['What does Filed cost?', '$19 once, no subscription. The download is a 7-day free trial. Buy it from the page: your license key arrives by email, and the launch offer (20% off) is applied for you.'],
     ],
   },
   belegfach: {
@@ -145,7 +145,7 @@ export const appPages: Record<string, {
     faq: [
       ['Is this a GoBD-compliant archive?', 'No. Belegfach is not certified. Ask your tax adviser how you must keep invoices.'],
       ['Which language is the app?', 'German.'],
-      ['What does Belegfach cost?', '€39 once, no subscription. The download is a 7-day free trial. Buying opens soon.'],
+      ['What does Belegfach cost?', '€39 once, no subscription. The download is a 7-day free trial. Buy it from the page: your license key arrives by email, and the launch offer (20% off) is applied for you.'],
     ],
   },
   pause: {

@@ -87,10 +87,11 @@ export default async function AppPage({ params }: Props) {
               </a>
               {app.price && (
                 <a href={buyHref(app)} className="h-btn">
-                  {app.buy ? `Buy for ${app.price}` : 'Email me when buying opens'}
+                  {app.buy ? `Buy for ${app.price} · 20% off` : 'Email me when buying opens'}
                 </a>
               )}
             </div>
+            {app.price && app.buy && <p className="h-meta">Launch offer: 20% off is applied at checkout. One payment, license key by email, no subscription.</p>}
             <p className="h-meta">{app.price ? `Beta · ${app.price} once` : 'Free beta'} · macOS {app.mac ?? 14} or later · Apple silicon and Intel</p>
           </div>
           <div className="h-product__stage h-in">

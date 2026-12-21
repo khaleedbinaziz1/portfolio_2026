@@ -28,6 +28,7 @@ export default function PricingPage() {
       <main className="h-wrap h-block h-legal">
         <h1 className="h-title">Pay once. No subscription.</h1>
         <p className="h-lede">Try a paid app before you decide. Squeeze is free for 15 files, the others for 7 days. All need macOS 14 or later unless noted.</p>
+        <p className="h-lede">Launch offer: 20% off every paid app, applied automatically when you press Buy.</p>
         {TABLES.map(([heading, list]) => (
           <section key={heading}>
             <h2 className="h-title h-title--sm">{heading}</h2>

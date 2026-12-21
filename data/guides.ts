@@ -31,7 +31,7 @@ export const guides: {
     description: 'Want zoom-on-click screen recording without a subscription? What Closeup does, what it leaves out, and when to pick something else.',
     intro: 'Screen Studio is a polished recorder with much more than zooming. If all you need is a demo that zooms where you click, a smaller tool may be enough.',
     sections: [
-      ['What Closeup does', 'It records your main screen, notes where you click and adds the zooms when it saves the video. It costs $39 once, with a 7-day free trial, and needs macOS 15 or later.'],
+      ['What Closeup does', 'It records your main screen, notes where you click and adds the zooms when it saves the video. It costs $29 once, with a 7-day free trial, and needs macOS 15 or later.'],
       ['What it does not do', 'This beta is for silent demos. It has no webcam overlay, no timeline editor, no captions and no background styling.'],
       ['When to choose something else', 'If you need narration, camera, editing or smooth cursor effects, choose a fuller recorder such as Screen Studio, and check its current price on its own site.'],
     ],
